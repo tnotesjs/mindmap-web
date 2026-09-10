@@ -1,3 +1,7 @@
+> ⚠️ **本仓库已迁移并归档**：代码已合并进 monorepo [tnotesjs/tnotesjs](https://github.com/tnotesjs/tnotesjs) 的 [`apps/mindmap-web`](https://github.com/tnotesjs/tnotesjs/tree/main/apps/mindmap-web)。后续开发、issues、发布（npm / Releases / Marketplace）均在新仓进行。本仓库仅供查阅历史。
+
+---
+
 # TNotes Mindmap Web
 
 极简思维导图 Web 应用，交互复刻幕布。**数据即 Markdown**：一个 `.md` 文件 = 一张脑图，脑图格式文件约定命名为 `*.tn-mindmap.md`。
